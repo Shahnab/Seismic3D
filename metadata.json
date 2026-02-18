@@ -1,0 +1,5 @@
+{
+  "name": "Seismic 3D: Earth Depth Visualizer",
+  "description": "An interactive 3D visualization of global earthquake data, featuring depth scaling.",
+  "requestFramePermissions": []
+}
